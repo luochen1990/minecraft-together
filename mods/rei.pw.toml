@@ -1,13 +1,13 @@
 name = "Roughly Enough Items (REI)"
-filename = "RoughlyEnoughItems-16.0.799-fabric.jar"
+filename = "RoughlyEnoughItems-26.3.824.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/nfn13YXA/versions/aWzTESNC/RoughlyEnoughItems-16.0.799-fabric.jar"
+url = "https://cdn.modrinth.com/data/nfn13YXA/versions/rKsAE6bX/RoughlyEnoughItems-26.3.824.jar"
 hash-format = "sha1"
-hash = "ea0efe8b13a52e9d8d5a18d062810117a7efec0f"
+hash = "b7bfe27288f68027fab7277f4cf84b9d243f8978"
 
 [update]
 [update.modrinth]
 mod-id = "nfn13YXA"
-version = "aWzTESNC"
+version = "rKsAE6bX"

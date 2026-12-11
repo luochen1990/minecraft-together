@@ -1,13 +1,13 @@
 name = "FabricSkyboxes"
-filename = "fabricskyboxes-0.7.4+mc1.21.jar"
+filename = "nuit-fabric-1.0.0+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YBz7DOs8/versions/yhQrKNAJ/fabricskyboxes-0.7.4%2Bmc1.21.jar"
+url = "https://cdn.modrinth.com/data/YBz7DOs8/versions/HWRWbb4u/nuit-fabric-1.0.0%2Bmc26.3.jar"
 hash-format = "sha1"
-hash = "d7c80f23792afc6018da2477d46804114529afca"
+hash = "4cd2c166450ee680a4da80f9e622c869a9cc1676"
 
 [update]
 [update.modrinth]
 mod-id = "YBz7DOs8"
-version = "yhQrKNAJ"
+version = "HWRWbb4u"

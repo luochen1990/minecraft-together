@@ -1,13 +1,13 @@
 name = "Talking Heads"
-filename = "TalkingHeads-1.0.9+1.21.1.jar"
+filename = "talking-heads-1.1.4+26.3+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Os35nfkh/versions/Cnxu1FAl/TalkingHeads-1.0.9%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Os35nfkh/versions/G8vIUTxk/talking-heads-1.1.4%2B26.3%2Bfabric.jar"
 hash-format = "sha1"
-hash = "1cebd7710c0b6dd06b4b9bcc76b090af28d0fdb1"
+hash = "4c5acf16df422fac735daff6b59bd9f17f58a936"
 
 [update]
 [update.modrinth]
 mod-id = "Os35nfkh"
-version = "Cnxu1FAl"
+version = "G8vIUTxk"

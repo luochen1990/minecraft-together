@@ -1,13 +1,13 @@
 name = "Round Trees"
-filename = "Round-Trees-8.0.zip"
+filename = "Round-Trees-8.4.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/XlqZTP4W/versions/baL7cp8y/Round-Trees-8.0.zip"
+url = "https://cdn.modrinth.com/data/XlqZTP4W/versions/pHtiPJzi/Round-Trees-8.4.zip"
 hash-format = "sha1"
-hash = "bce430ddcc665d057dc56ad85b509a9dfd866e03"
+hash = "877141b65aaa395cd4a4562f8aa548d5eec0d7fe"
 
 [update]
 [update.modrinth]
 mod-id = "XlqZTP4W"
-version = "baL7cp8y"
+version = "pHtiPJzi"

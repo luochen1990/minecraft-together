@@ -1,16 +1,13 @@
 name = "MinecraftTogether"
 author = "luochen1990@gmail.com"
-version = "1.1.0"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9a421d5117ce29edc75654c17bd53fd3eeab40777db78b5f1bfe7e7bbc176a87"
+hash = "d2031105344390dc61205590b3e143a77ce6d4e850cb97808a1b04303f7f0e3d"
 
 [versions]
-fabric = "0.17.2"
-minecraft = "1.21.1"
-
-[options]
-acceptable-game-versions = ["1.21"]
+fabric = "0.20.1"
+minecraft = "26.3"

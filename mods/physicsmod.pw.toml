@@ -1,13 +1,13 @@
 name = "Physics Mod"
-filename = "physics-mod-3.0.24-mc-1.21.1-fabric.jar"
+filename = "physics-mod-3.2.7-mc-26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Xy8aRQKS/versions/R3aluipj/physics-mod-3.0.24-mc-1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/Xy8aRQKS/versions/GzJiQkYg/physics-mod-3.2.7-mc-26.3-fabric.jar"
 hash-format = "sha1"
-hash = "04e1451ac24343470eb98f2184ad67a29e41269a"
+hash = "0b67b77822c5d328208812532bf7c71caa2ec4f4"
 
 [update]
 [update.modrinth]
 mod-id = "Xy8aRQKS"
-version = "R3aluipj"
+version = "GzJiQkYg"

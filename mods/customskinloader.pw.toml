@@ -1,13 +1,13 @@
 name = "CustomSkinLoader"
-filename = "CustomSkinLoader_Fabric-14.27.jar"
+filename = "CustomSkinLoader_Universal-15.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/idMHQ4n2/versions/Fsrt5ueW/CustomSkinLoader_Fabric-14.27.jar"
+url = "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
 hash-format = "sha1"
-hash = "1d6739052adf3115dd134a9c7f84fe1319ff2687"
+hash = "324e6921ecd576e44875981466e7f22170b6541a"
 
 [update]
 [update.modrinth]
 mod-id = "idMHQ4n2"
-version = "Fsrt5ueW"
+version = "yyYvYfZI"
