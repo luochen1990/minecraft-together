@@ -1,13 +1,13 @@
 name = "Remote Player Waypoints for Xaero's Map"
-filename = "maplink-fabric-4.1.2-1.21-1.21.1.jar"
+filename = "maplink-fabric-4.6.0-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kiByZ6gx/versions/MuHp7NZN/maplink-fabric-4.1.2-1.21-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/kiByZ6gx/versions/c6ZJQafy/maplink-fabric-4.6.0-26.3.jar"
 hash-format = "sha1"
-hash = "9a00fd06bc968b130fcc28601163ad0e19e9ab65"
+hash = "802b6b159dfcacf23b25b223938740ca5610c82c"
 
 [update]
 [update.modrinth]
 mod-id = "kiByZ6gx"
-version = "MuHp7NZN"
+version = "c6ZJQafy"

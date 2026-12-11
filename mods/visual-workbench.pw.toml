@@ -1,13 +1,13 @@
 name = "Visual Workbench"
-filename = "VisualWorkbench-v21.1.1-1.21.1-Fabric.jar"
+filename = "visualworkbench-v26.3.0-mc26.3.x+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kfqD1JRw/versions/fGXmFJ8q/VisualWorkbench-v21.1.1-1.21.1-Fabric.jar"
+url = "https://cdn.modrinth.com/data/kfqD1JRw/versions/rcsB2H1O/visualworkbench-v26.3.0-mc26.3.x%2Bfabric.jar"
 hash-format = "sha1"
-hash = "2cb424841dea0eb6073b8a78ea6ae81fa73da0bc"
+hash = "06f606064a00bd6246bc39a330742c83c4d2bfdd"
 
 [update]
 [update.modrinth]
 mod-id = "kfqD1JRw"
-version = "fGXmFJ8q"
+version = "rcsB2H1O"

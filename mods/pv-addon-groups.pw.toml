@@ -1,13 +1,13 @@
 name = "pv-addon-groups"
-filename = "pv-addon-groups-1.1.1.jar"
+filename = "pv-addon-groups-2.0.0-beta.2+26.3-fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/g2HFPeCl/versions/IekmKjyq/pv-addon-groups-1.1.1.jar"
+url = "https://cdn.modrinth.com/data/g2HFPeCl/versions/FWvfl1Ia/pv-addon-groups-2.0.0-beta.2%2B26.3-fabric.jar"
 hash-format = "sha1"
-hash = "065b44daef8f25d0cf35c24da7239ec3921aa5da"
+hash = "75451801d37f01384c625d3d7bb59926e621264a"
 
 [update]
 [update.modrinth]
 mod-id = "g2HFPeCl"
-version = "IekmKjyq"
+version = "FWvfl1Ia"

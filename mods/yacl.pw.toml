@@ -1,13 +1,13 @@
 name = "YetAnotherConfigLib (YACL)"
-filename = "yet_another_config_lib_v3-3.8.1+1.21.1-fabric.jar"
+filename = "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/UCDofDYx/yet_another_config_lib_v3-3.8.1%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar"
 hash-format = "sha1"
-hash = "b2807abb067142accce3c489e7e485fd97d4339c"
+hash = "f653be8298b329fb5c9a46b79a3116f62359e500"
 
 [update]
 [update.modrinth]
 mod-id = "1eAoo2KR"
-version = "UCDofDYx"
+version = "GAdyZJj9"

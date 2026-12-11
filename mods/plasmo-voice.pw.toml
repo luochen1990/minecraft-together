@@ -1,13 +1,13 @@
 name = "Plasmo Voice"
-filename = "plasmovoice-fabric-1.21-2.1.8.jar"
+filename = "plasmovoice-fabric-26.3-2.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/ZbxxzdUj/plasmovoice-fabric-1.21-2.1.8.jar"
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/JDDFU2Hm/plasmovoice-fabric-26.3-2.2.0.jar"
 hash-format = "sha1"
-hash = "9d687092290f7e5f9c4571645ad6379d84f03465"
+hash = "c179c08784903b01be4859d6a933ef486f5f941b"
 
 [update]
 [update.modrinth]
 mod-id = "1bZhdhsH"
-version = "ZbxxzdUj"
+version = "JDDFU2Hm"

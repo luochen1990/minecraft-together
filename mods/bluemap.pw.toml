@@ -1,13 +1,13 @@
 name = "BlueMap"
-filename = "bluemap-5.7-fabric.jar"
+filename = "bluemap-5.30-fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/swbUV1cr/versions/Dr2hvJBc/bluemap-5.7-fabric.jar"
+url = "https://cdn.modrinth.com/data/swbUV1cr/versions/a0AceKdM/bluemap-5.30-fabric.jar"
 hash-format = "sha1"
-hash = "42777d6140234a75243c04156b63cfbe562a1cdb"
+hash = "f7895f869ac9bc2a8ffa943a8d0b817deb65dc31"
 
 [update]
 [update.modrinth]
 mod-id = "swbUV1cr"
-version = "Dr2hvJBc"
+version = "a0AceKdM"

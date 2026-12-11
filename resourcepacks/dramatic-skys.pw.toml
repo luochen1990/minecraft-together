@@ -1,13 +1,13 @@
 name = "Dramatic Skys"
-filename = "Dramatic Skys Demo 1.5.3.36.2.zip"
+filename = "Dramatic Skys Demo 1.5.3.36.6.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/2YyNMled/versions/Y8mjFzcP/Dramatic%20Skys%20Demo%201.5.3.36.2.zip"
+url = "https://cdn.modrinth.com/data/2YyNMled/versions/4MZQy9nc/Dramatic%20Skys%20Demo%201.5.3.36.6.zip"
 hash-format = "sha1"
-hash = "483049f9e82cfaedb51748124ea92237c9c28371"
+hash = "8953223ba4d04261917b2e29bdcc1841297a5efa"
 
 [update]
 [update.modrinth]
 mod-id = "2YyNMled"
-version = "Y8mjFzcP"
+version = "4MZQy9nc"
