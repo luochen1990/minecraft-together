@@ -1,7 +1,6 @@
 {
-  "regular": {
-    "disableMouseMove": false,
-    "disableMouseClick": false
+  "status": {
+    "status": "DISABLED"
   },
   "preset": {
     "type": "builtin",

@@ -10,7 +10,7 @@ hash = "1f9e055adb7494cd12418736f40647136e430ed86f76fdd4cee7633a7cce0c23"
 
 [[files]]
 file = "config/yosbr/config/touchcontroller/config.json"
-hash = "09672a7305be871150eb4ba6963bfb30f0fea4727212278d5dc4f9d53b61280e"
+hash = "6ea49214fe1648f4c80d3274ff9bc573bcc15c0b780cdafcea9ffd7439b5d6c2"
 
 [[files]]
 file = "config/yosbr/options.txt"
