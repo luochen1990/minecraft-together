@@ -46,10 +46,10 @@ hideLightningFlashes:false
 hideSplashTexts:false
 mouseSensitivity:0.5
 damageTiltStrength:1.0
-highContrast:true
+highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","programmer_art","high_contrast","file/FreshAnimations_v1.9.2.zip","file/Dramatic Skys Demo 1.5.3.29.zip","file/Faithful 64x - Release 6.zip","file/Round-Trees-7.1-1.19+.zip","file/redstoneauxiliary.zip"]
-incompatibleResourcePacks:["appleskin","computercraft","controlling","distanthorizons","searchables","xaerominimap","xaeroworldmap","file/Dramatic Skys Demo 1.5.3.29.zip","file/Round-Trees-7.1-1.19+.zip","file/redstoneauxiliary.zip"]
+resourcePacks:["vanilla","fabric","file/FreshAnimations_v1.11.2_26.1+.zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","file/Faithful 64x - Release 15.zip","file/Round-Trees-8.4.zip","file/redstoneauxiliary.zip"]
+incompatibleResourcePacks:["file/redstoneauxiliary.zip"]
 lastServer:
 lang:zh_cn
 chatVisibility:0
@@ -170,14 +170,14 @@ key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
 soundCategory_master:1.0
-soundCategory_music:0.05399061032863843
+soundCategory_music:1.0
 soundCategory_record:1.0
-soundCategory_weather:0.017605633802816902
-soundCategory_block:0.1056338028169014
-soundCategory_hostile:0.01056338028169014
-soundCategory_neutral:0.014084507042253521
-soundCategory_player:0.056338028169014086
-soundCategory_ambient:0.02464788732394366
+soundCategory_weather:1.0
+soundCategory_block:1.0
+soundCategory_hostile:1.0
+soundCategory_neutral:1.0
+soundCategory_player:1.0
+soundCategory_ambient:1.0
 soundCategory_voice:1.0
 modelPart_cape:true
 modelPart_jacket:true

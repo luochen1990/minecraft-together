@@ -14,7 +14,7 @@ hash = "6ea49214fe1648f4c80d3274ff9bc573bcc15c0b780cdafcea9ffd7439b5d6c2"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "9b8f5648623af1e7b22570a024282a6235ecba9fc548854b3c1fbb98b4fc0c99"
+hash = "a89e9cdf1bbd80954985d73307fe8411ac2868307c12f180b122d4165c647f2d"
 
 [[files]]
 file = "config/yosbr/servers.dat"
